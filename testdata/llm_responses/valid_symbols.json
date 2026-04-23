@@ -1,0 +1,17 @@
+{
+  "id": "msg_01XFDUDYJgAACzvnptvVoYEL",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"symbols\": [{\"symbol\": \"Cookie.parse\", \"type\": \"method\", \"confidence\": \"high\", \"reasoning\": \"The parse method has insufficient input validation allowing ReDoS\"}, {\"symbol\": \"CookieJar.setCookie\", \"type\": \"method\", \"confidence\": \"medium\", \"reasoning\": \"setCookie passes unsanitized input to parse\"}]}"
+    }
+  ],
+  "model": "claude-sonnet-4-5-20250929",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 1523,
+    "output_tokens": 87
+  }
+}

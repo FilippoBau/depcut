@@ -1,0 +1,17 @@
+{
+  "id": "msg_02YGEVEZKhBBDawnouvWpZFM",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"symbols\": [{\"symbol\": \"*\", \"type\": \"unknown\", \"confidence\": \"low\", \"reasoning\": \"could not determine specific vulnerable symbols\"}]}"
+    }
+  ],
+  "model": "claude-sonnet-4-5-20250929",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 1200,
+    "output_tokens": 42
+  }
+}

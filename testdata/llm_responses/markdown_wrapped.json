@@ -1,0 +1,17 @@
+{
+  "id": "msg_03ZHFWFALiCCEbxopvwXqaGN",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "Here are the vulnerable symbols:\n\n```json\n{\"symbols\": [{\"symbol\": \"merge\", \"type\": \"function\", \"confidence\": \"high\", \"reasoning\": \"merge performs deep object merging without prototype pollution protection\"}]}\n```"
+    }
+  ],
+  "model": "claude-sonnet-4-5-20250929",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 1800,
+    "output_tokens": 65
+  }
+}
