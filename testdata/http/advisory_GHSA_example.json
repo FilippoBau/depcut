@@ -1,0 +1,29 @@
+{
+  "ghsa_id": "GHSA-72xf-g2v4-qvf3",
+  "cve_id": "CVE-2023-26136",
+  "summary": "tough-cookie Prototype Pollution vulnerability",
+  "severity": "critical",
+  "description": "Versions of tough-cookie before 4.1.3 are vulnerable to Prototype Pollution due to improper handling of Cookies when using CookieJar in rejectPublicSuffixes=false mode.",
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "tough-cookie"
+      },
+      "vulnerable_version_range": "< 4.1.3",
+      "first_patched_version": {
+        "identifier": "4.1.3"
+      },
+      "vulnerable_functions": [
+        "Cookie.parse",
+        "CookieJar.setCookie"
+      ]
+    }
+  ],
+  "references": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2023-26136",
+    "https://github.com/salesforce/tough-cookie/commit/12345"
+  ],
+  "published_at": "2023-07-01T00:00:00Z",
+  "html_url": "https://github.com/advisories/GHSA-72xf-g2v4-qvf3"
+}
