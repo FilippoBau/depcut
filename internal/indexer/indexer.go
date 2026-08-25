@@ -44,6 +44,7 @@ func IndexRepo(ctx context.Context, repoRoot string, cfg FilterConfig) (IndexRes
 		}
 
 		relPath, _ := filepath.Rel(repoRoot, path)
+		relPath = normalizeRelPath(relPath)
 		lang, _, ok := languageForFile(path)
 		if !ok {
 			return nil
